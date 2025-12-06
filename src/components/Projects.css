@@ -1,0 +1,65 @@
+img{
+    height: 200px;
+    width:  250px;
+}
+
+.projects{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    color: black;
+    gap: 300px;
+    font-size: 20px;
+    padding-top: 30px;
+}
+
+
+
+p{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+}
+
+
+label{
+    font-size: 20px;
+    color: black;   
+}
+
+td{
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+
+th{
+    color: #00bfff;
+
+}
+
+
+body{
+    text-align: center;
+}
+
+.projects-table {
+  width: 100%;
+
+  margin-top: 20px;
+}
+
+.projects-table th,
+.projects-table td {
+  border: 1px solid #000000;
+  padding: 10px;
+  text-align: left;
+}
+
+.projects-table th {
+  background-color: #000000;
+}
+
+.projects-table button {
+  margin-right: 8px;
+}
